@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/jackccrawford-sendblue-mcp-badge.png)](https://mseep.ai/app/jackccrawford-sendblue-mcp)
+
 # Sendblue MCP
 
 SMS/iMessage for AI agents — secure, polling-based, no webhooks required.
